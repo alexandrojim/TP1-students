@@ -15,9 +15,9 @@ L’objectif de ce TP est de découvrir la manière de déclarer et résoudre le
 *The objective of this lab is to discover how to declare and solve the Markov Decision Process (MDP) as well as the different aspects of reinforcement learning (Reinforcement Learning = RL)*
 
 ### General instructions
-1. Tous les codes sont écrits en Python et ont été testés sur Google Collab et [Noteable.io](https://app.noteable.io). Veuillez suivre les instructions sur les Notebooks Jupyter correspondants à chaque exercice afin d'installer les libraries nécessaires.
+1. Tous les codes sont écrits en Python et ont été testés sur Google Collab. Veuillez suivre les instructions sur les Notebooks Jupyter correspondants à chaque exercice afin d'installer les libraries nécessaires.
 
-    *All codes are written in Python and were tested on Google Collab and [Noteable.io](https://app.noteable.io). Please follow the instructions on the corresponding Jupyter Notebooks from each exercise in order to install the necessary libraries.*
+    *All codes are written in Python and were tested on Google Collab. Please follow the instructions on the corresponding Jupyter Notebooks from each exercise in order to install the necessary libraries.*
 
 2. Les CRs du TP vont consister en les codes-source Python ou Jupyter des Exos 1, 2 et 3 (avec vos propres modifications, rajouts et commentaires, intégrés). Les 3 CRs est à déposer sur Moodle (dossier CR_TP1_votre_option (ISI, SAR, IPS, app)). 
 
@@ -39,7 +39,7 @@ L'objectif de l'exercice est de mettre en œuvre l'algorithme Q-learning pour fa
 
 *The objective of the exercise is to implement the Q-learning algorithm to make an agent walk through a frozen path avoiding the holes until it reaches the goal. The instructions are in the folder exo-03 and file exo-03.ipynb. All the sections where you need to comment and code are explicitly remarked. You may modify other parts of the code, but make sure you comment about it.*
 
-### Exo. facultatif : Blackjack
+### Exo. facultatif / *optional* : Blackjack
 L'objectif de l'exercice est de comparer deux algorithmes pour résoudre un problème d'apprentissage par renforcement. Les algorithmes sont : SARSA et Q-learning. Le problème d'apprentissage par renforcement est le jeu Blackjack. Suivez attentivement les instructions du fichier exo-optional.ipynb dans le dossier exo-optional. 
 
 *The objective of the exercise is to compare two algorithms to solve a reinforcement learning problem. The algorithms are SARSA and Q-learning. The reinforcement learning problem is the game Blackjack. Follow carefully the instructions of the file exo-optional.ipynb inside the folder exo-optional.*
