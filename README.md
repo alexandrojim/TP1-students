@@ -5,7 +5,7 @@
 - Code UE : UM4RBI12
 - Chargé de Cours et resp. UE : Prof. Daniel Racoceanu
 - Chargé de TP : Gabriel Jimenez
-- Version : nov. 2025
+- Version : nov. 2026
 
 ## Travaux Pratiques (TP) / *Laboratories (Labs)*
 ### TP1 - Processus markoviens et apprentissage par renforcement *(Markovian Decision Process and Reinforcement Learning)*
